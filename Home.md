@@ -1,7 +1,7 @@
 # Welcome to the afplib wiki!
 
 Where to go next?
-* [[Overview]]
+* [[What is AFPlib?]]
 * [[Installation]]
 * [[Hello World Example]]
 * [[Reading AFP]]
