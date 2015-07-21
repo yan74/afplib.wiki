@@ -14,7 +14,7 @@ try (AfpInputStream afpin = new AfpInputStream(new FileInputStream(file))) {
 	}
 }
 ```
-If you need to mark certain structured fields, e.g. the position of a resource or a page you can use getCurrentOffset() to save the current data stream position. This can be used to position the underlying InputStream (e.g. the FileInputStream):
+If you need to mark certain structured fields, e.g. the position of a resource or a page you can use getCurrentOffset() to save the current data stream position. This can be used to position the underlying InputStream (e.g. the FileInputStream) - NOTE: This won't work if you are using BufferedInputStream (see below):
 ```java
 FileInputStream fis = new FileInputStream(file);
 AfpInputStream ain = new AfpInputStream(fis);
