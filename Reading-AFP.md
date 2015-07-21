@@ -1,6 +1,6 @@
 You have three options in order to read APF:
 * Using org.afplib.io.AfpInputStream which is a java.io.InputStream
-* Using org.afplib.io.AfpFile which is a java.io.InputStream
+* Using org.afplib.io.AfpFile which is a java.io.RandomAccessFile
 * Using org.afplib.io.AfpMappedFile which uses a java.nio.MappedByteBuffer to map the file into memory.
 
 The last one was implemented suspecting this will speed up I/O on large AFP files, but in reality no performance gain could be measured.
