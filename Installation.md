@@ -13,7 +13,7 @@ Example POM:
         <dependency>
             <groupId>org.afplib</groupId>
             <artifactId>afplib</artifactId>
-            <version>0.0.9</version>
+            <version>0.0.11</version>
         </dependency>
         <dependency>
             <groupId>org.eclipse.emf</groupId>
