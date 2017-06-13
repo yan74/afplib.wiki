@@ -7,5 +7,6 @@ Where to go next?
 * [[Reading AFP]]
 * [[Creating AFP]]
 * [[Create an AFP Filter]]
+* [[Work with IOCA and SDF (Self Defined Fields)]]
 * [[Working with Resources]]
 * [[Samples]]
